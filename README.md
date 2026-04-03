@@ -1,0 +1,1 @@
+# javascript-er-eveleri-5.-hafta-dev
